@@ -12,6 +12,11 @@ After completing any non-trivial code change (edit, write, bug fix, refactor,
 new feature), you MUST invoke the `code-reviewer` agent as a quality gate
 before declaring the task done.
 
+If the change touches authentication, authorization, secrets, cryptography,
+user input handling, file or process execution, network requests,
+serialization, or dependency/CI configuration, also invoke the
+`security-reviewer` agent in parallel with `code-reviewer`.
+
 Skip only when:
 - The change is a trivial typo or formatting-only fix
 - The user explicitly asks to skip review
